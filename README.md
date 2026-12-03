@@ -3,7 +3,15 @@
 **Live demo:** https://chandrasen74.github.io/Happy-Cake-Day/  
 **Repository:** https://github.com/Chandrasen74/Happy-Cake-Day
 
+![Demo GIF of Happy-Cake-Day](demo.gif)
+
+<details>
+<summary>Static screenshot</summary>
+
 ![Screenshot of Happy-Cake-Day](screenshot.png)
+
+
+</details>
 
 ## Overview
 `Happy-Cake-Day` is a HTML/CSS/JavaScript project.
